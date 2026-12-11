@@ -4,6 +4,7 @@ import { BlogService } from '../../services/blog.service';
 import { BlogPost } from '../../models/blog-post.model';
 import { LoadingScreenComponent } from '../../../../shared/components/loading-screen/loading-screen';
 import { API_CONFIG } from '../../../../core/config/api.config';
+import { SeoService } from '../../../../core/seo/seo.service';
 
 @Component({
   selector: 'app-hir-reszletek',
@@ -16,6 +17,7 @@ import { API_CONFIG } from '../../../../core/config/api.config';
 export class HirReszletek implements OnInit {
   private route = inject(ActivatedRoute);
   private blogService = inject(BlogService);
+  private seoService = inject(SeoService);
   
   cikk = signal<BlogPost | null>(null);
   hiba = signal<string | null>(null);
@@ -28,7 +30,9 @@ export class HirReszletek implements OnInit {
           // Ha relatívak a képek a szerver HTML-ben, itt korrigáljuk az elérési utat
           const content = adat.content ?? '';
           const javitottTartalom = content.replace(/src="\/media/g, `src="${API_CONFIG.baseUrl}/media`);
-          this.cikk.set({ ...adat, content: javitottTartalom });
+          const frissitettCikk = { ...adat, content: javitottTartalom };
+          this.cikk.set(frissitettCikk);
+          this.seoService.updateArticleSeo(frissitettCikk, `/hirek/${url}`);
         },
         error: (err) => {
           console.error('Hiba a cikk lekérésekor:', err);
