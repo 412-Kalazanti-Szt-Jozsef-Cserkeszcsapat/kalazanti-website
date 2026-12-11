@@ -1,4 +1,6 @@
 User-agent: *
-Allow: /
+Disallow: /
 
-Sitemap: https://kalazanti.hu/sitemap.xml
+# Amikor élesíted az oldalt, cseréld le a "Disallow: /" sort erre:
+# Allow: /
+# Sitemap: https://kalazanti.hu/sitemap.xml

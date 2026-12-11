@@ -17,35 +17,35 @@ const routes = [
     title: 'Programok és Csapatnaptár | 412. Kalazanti Cserkészcsapat',
     description:
       'Tekintsd meg a 412. Kalazanti Szent József Cserkészcsapat aktuális programjait, portyáit, rajprogramjait és csapatnaptárát!',
-    robots: 'index, follow',
+    robots: 'noindex, nofollow',
   },
   {
     path: 'hirek',
     title: 'Hírek és Beszámolók | 412. Kalazanti Cserkészcsapat',
     description:
       'Legfrissebb hírek, tábori beszámolók, krónikák és felhívások a 412. Kalazanti Szent József Cserkészcsapat életéből.',
-    robots: 'index, follow',
+    robots: 'noindex, nofollow',
   },
   {
     path: 'kapcsolat',
     title: 'Kapcsolat és Elérhetőségek | 412. Kalazanti Cserkészcsapat',
     description:
       'Lépj kapcsolatba a 412. Kalazanti Szent József Cserkészcsapattal! Székhely: 1165 Budapest, Pilóta utca 27., e-mail: 412@cserkesz.hu.',
-    robots: 'index, follow',
+    robots: 'noindex, nofollow',
   },
   {
     path: 'tamogatas',
     title: 'Támogatás és Adományozás | 412. Kalazanti Cserkészcsapat',
     description:
       'Támogasd a 412. Kalazanti Szent József Cserkészcsapatot és alapítványát online adománnyal vagy adód 1%-ával!',
-    robots: 'index, follow',
+    robots: 'noindex, nofollow',
   },
   {
     path: 'rolunk',
     title: 'Rólunk | 412. Kalazanti Szent József Cserkészcsapat',
     description:
       'Ismerd meg a 412. Kalazanti Szent József Cserkészcsapat történetét, közösségét és hagyományait 1989 óta Mátyásföldön.',
-    robots: 'index, follow',
+    robots: 'noindex, nofollow',
   },
 ];
 
